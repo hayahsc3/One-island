@@ -521,7 +521,7 @@ class IslandController(private val ctx: Context) {
         try {
             val opts = ActivityOptions.makeBasic()
             if (Build.VERSION.SDK_INT >= 34) {
-                opts.setPendingIntentBackgroundActivityStartMode(ActivityOptions.MODE_BACKGROUND_ACTIVITY_ALLOWED)
+                opts.setPendingIntentBackgroundActivityStartMode(ActivityOptions.MODE_BACKGROUND_ACTIVITY_START_ALLOWED)
             }
             pi.send(ctx, 0, null, null, null, null, opts.toBundle())
         } catch (_: Exception) {
